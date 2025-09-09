@@ -1,0 +1,308 @@
+/* Enhanced animations and fixes for the portfolio website */
+
+/* Base animation classes */
+.hidden, .animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hidden.show, .animate-on-scroll.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Staggered animation delays */
+.hidden:nth-child(1) { transition-delay: 0.1s; }
+.hidden:nth-child(2) { transition-delay: 0.2s; }
+.hidden:nth-child(3) { transition-delay: 0.3s; }
+.hidden:nth-child(4) { transition-delay: 0.4s; }
+.hidden:nth-child(5) { transition-delay: 0.5s; }
+
+/* Enhanced skill animations */
+.skill-item {
+    opacity: 0;
+    transform: translateX(-20px);
+    transition: all 0.6s ease;
+}
+
+.skill-item.animate {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.skill-item:hover {
+    transform: translateY(-3px);
+    transition: transform 0.3s ease;
+}
+
+/* Progress bar animations */
+.progress-fill {
+    width: 0%;
+    transition: width 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.progress-fill::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.2),
+        transparent
+    );
+    transform: translateX(-100%);
+    animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+/* Enhanced project card animations */
+.project-card {
+    transform: translateY(50px);
+    opacity: 0;
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.project-card.show {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.project-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    transition: all 0.3s ease;
+}
+
+/* About section animations */
+.text-about {
+    transform: translateX(-50px);
+    opacity: 0;
+    transition: all 1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.text-about.show {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.image-about {
+    transform: translateX(50px);
+    opacity: 0;
+    transition: all 1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.image-about.show {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+/* Portal particle effects */
+.particle {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    opacity: 0.8;
+    animation: particleFloat 5s linear infinite;
+    z-index: 0;
+}
+
+@keyframes particleFloat {
+    0% {
+        transform: translateY(0) scale(1) rotate(0deg);
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.7;
+    }
+    100% {
+        transform: translateY(-600px) scale(0.3) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Navigation active states */
+.nav-link.active {
+    color: var(--hover-color) !important;
+    position: relative;
+}
+
+.nav-link.active::after {
+    width: 100% !important;
+}
+
+/* Form enhancements */
+.form-group {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(214, 137, 16, 0.15);
+}
+
+.form-group label {
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus + label,
+.form-group textarea:focus + label {
+    transform: translateY(-2px);
+    color: var(--hover-color);
+}
+
+/* Success and error message animations */
+.success, .error {
+    transform: translateY(-10px);
+    opacity: 0;
+    animation: slideInDown 0.5s ease forwards;
+}
+
+@keyframes slideInDown {
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Enhanced button hover effects */
+.btn, .visit-button {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn::before, .visit-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.2),
+        transparent
+    );
+    transition: left 0.5s;
+}
+
+.btn:hover::before, .visit-button:hover::before {
+    left: 100%;
+}
+
+/* Scroll indicator */
+.scroll-indicator {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: rgba(214, 137, 16, 0.3);
+    z-index: 9999;
+}
+
+.scroll-progress {
+    height: 100%;
+    background: var(--hover-color);
+    width: 0%;
+    transition: width 0.1s ease;
+}
+
+/* Loading animations */
+.loading {
+    position: relative;
+    color: transparent !important;
+}
+
+.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 16px;
+    height: 16px;
+    margin: -8px 0 0 -8px;
+    border: 2px solid #fff;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Mobile responsiveness fixes */
+@media (max-width: 768px) {
+    .hidden, .animate-on-scroll {
+        transform: translateY(20px);
+    }
+    
+    .text-about, .image-about {
+        transform: translateY(30px);
+    }
+    
+    .text-about.show, .image-about.show {
+        transform: translateY(0);
+    }
+    
+    .project-card {
+        transform: translateY(30px);
+    }
+}
+
+/* Accessibility improvements */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Focus indicators */
+*:focus {
+    outline: 2px solid var(--hover-color);
+    outline-offset: 2px;
+    border-radius: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .custom-navbar {
+        background: rgba(0, 0, 0, 0.9) !important;
+        border: 2px solid #fff;
+    }
+    
+    .progress-fill {
+        background: #fff !important;
+    }
+}
+
+/* Print styles */
+@media print {
+    .navbar, .contact-form, .particles {
+        display: none !important;
+    }
+    
+    .hidden, .animate-on-scroll {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}

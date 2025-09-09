@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/projects.css">
+    <link rel="stylesheet" href="css/skills.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/contains.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <script src="js/script.js"></script>
+
+    <title>Portfolio For Software Tester</title>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav class="fixed-top navbar navbar-expand-lg w-100 custom-navbar">
+                <div class="d-flex justify-content-between align-items-center w-100">
+
+                    <!-- Portfolio on the left -->
+                    <a class="navbar-brand" href="#" id="adminLink"><span class="fw-medium fs-1 fw-medium">Mo.<span></span><span
+                                class="fs-4">.Araby</span></a>
+
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <!-- Centered navigation links -->
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <div class="navbar-nav d-flex flex-row gap-3 fw-medium fs-">
+                            <a class="nav-link" href="#">Home</a>
+                            <a class="nav-link" href="#about">About Me</a>
+                            <a class="nav-link" href="#skills">Skills</a>
+                            <a class="nav-link" href="#projects">Projects</a>
+                            <a class="nav-link" href="#contact">Comments</a>
+                            <a class="nav-link" href="#contains">Contact Me</a>
+                        </div>
+                    </div>
+
+                    <!-- Language switcher and GitHub icon on the right -->
+                    <div class="d-flex align-items-center">
+                        <div class="language-switcher me-3">
+                            <button id="languageToggle" class="btn btn-outline-light btn-sm">
+                                <i class="fas fa-language me-1"></i> AR
+                            </button>
+                        </div>
+                        <div class="git-hubb">
+                            <a href="https://github.com/Mohamedgog" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="main">
+                <div class="text">
+                    <h2 class="mb-3 fs-1" data-en="Hello, my name is" data-ar="مرحباً، اسمي">Hello, my name is</h2>
+                    <h1 class="mb-3 name">Mohamed <span>Araby</span></h1>
+                    <h3 class="h3 fs-1" data-en="I'm a" data-ar="أنا">I'm a <span id="typed-text"></span></h3>
+
+                    <div class="mylink mt-5">
+                        <a href="https://www.facebook.com/share/19tQbokwFr/"><i class="fab fa-facebook-f"></i></a>
+                        <a href="mailto:moaraby1110@gmail.com"><i class="fas fa-envelope"></i></a>
+                        <a href="https://github.com/Mohamedgog" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    
+                        <a href="https://www.linkedin.com/in/mohamed-araby-doma?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"
+                            rel="noopener noreferrer">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+
+                    <a href="./cv/./cv/Mohamed_Araby_CV.pdf" download class="btn">Download CV</a>
+                </div>
+                <div class="img mt-5">
+                    <img src="imgs/WhatsApp Image 2025-08-20 at 3.07.08 AM.jpg" alt="Mohamed Araby">
+                </div>
+            </div>
+        </div>
+    </header>
+
+   <article id="about" class="about">
+        <div class="container">
+            <div class="text-about hidden">
+                <h2 class="h2 hidden" data-en="About Me" data-ar="معلومات عني">About <span>Me</span></h2>
+                <h4 class="h4 hidden" data-en="Software Tester" data-ar="مختبر برمجيات">Software Tester</h4>
+                <p data-en="I am Mohamed Araby, a software testing engineer specialized in quality assurance and quality control with extensive experience in developing and implementing comprehensive testing strategies." data-ar="أنا محمد عربي، مهندس اختبار برمجيات متخصص في ضمان الجودة ومراقبة الجودة مع خبرة واسعة في تطوير وتنفيذ استراتيجيات اختبار شاملة.">
+                    I am Mohamed Araby, a software testing engineer specialized in quality assurance and quality control with extensive experience in developing and implementing comprehensive testing strategies.
+                </p>
+                <p data-en="I believe that successful software must be reliable, efficient, and user-friendly. I use the latest testing methodologies and tools to ensure applications meet the highest quality standards while providing seamless user experiences." data-ar="أعتقد أن البرنامج الناجح يجب أن يكون موثوقًا به وفعالًا وسهل الاستخدام. أستخدم أحدث منهجيات وأدوات الاختبار لضمان تلبية التطبيقات لأعلى معايير الجودة مع توفير تجارب مستخدم سلسة.">
+                    I believe that successful software must be reliable, efficient, and user-friendly. I use the latest testing methodologies and tools to ensure applications meet the highest quality standards while providing seamless user experiences.
+                </p>
+                <p data-en="I focus on writing detailed test cases, executing thorough manual and automated tests, and ensuring optimal performance across different environments. I also prioritize security aspects to guarantee robust and secure applications." data-ar="أركز على كتابة حالات اختبار مفصلة، وتنفيذ اختبارات يدوية وآلية شاملة، وضمان الأداء الأمثل عبر بيئات مختلفة. أعطي أولوية أيضًا لجوانب الأمان لضمان تطبيقات قوية وآمنة.">
+                    I focus on writing detailed test cases, executing thorough manual and automated tests, and ensuring optimal performance across different environments. I also prioritize security aspects to guarantee robust and secure applications.
+                </p>
+                <p data-en="If you're looking for a QA engineer who delivers high-quality, thoroughly tested software solutions, you're in the right place. Let's start our journey together!" data-ar="إذا كنت تبحث عن مهندس ضمان جودة يقدم حلول برمجية عالية الجودة وتم اختبارها بدقة، فأنت في المكان الصحيح. دعنا نبدأ رحلتنا معًا!">
+                    If you're looking for a QA engineer who delivers high-quality, thoroughly tested software solutions, you're in the right place. Let's start our journey together!
+                </p>
+                <button class="btn" data-en="Read more" data-ar="اقرأ المزيد">Read more</button>
+            </div>
+            <div class="image-about hidden">
+                <div class="portal-container">
+                    <div class="portal-back"></div>
+                    <img src="./imgs/d9e800d5-359c-4656-8368-711a85c97e1d.png" alt="About Me Image">
+                    <div class="portal-front"></div>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <article id="skills" class="skills">
+        <h2 class="section-title animate-on-scroll" data-en="Skills" data-ar="المهارات">Skills</h2>
+        <p class="section-subtitle animate-on-scroll" data-en="My technical and professional experiences" data-ar="خبراتي التقنية والمهنية">My technical and professional experiences</p>
+
+        <div class="skills-grid">
+            <div class="skill-category animate-on-scroll">
+                <h3 class="category-title" data-en="Testing Types" data-ar="أنواع الاختبار">Testing Types</h3>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span data-en="Manual Testing" data-ar="الاختبار اليدوي">Manual Testing</span>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="90"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span data-en="Automation Testing" data-ar="اختبار الأتمتة">Automation Testing</span>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="85"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span data-en="Performance Testing" data-ar="اختبار الأداء">Performance Testing</span>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="80"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span data-en="Security Testing" data-ar="اختبار الأمان">Security Testing</span>
+                        <span class="skill-percentage">75%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="75"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category animate-on-scroll">
+                <h3 class="category-title" data-en="Testing Tools" data-ar="أدوات الاختبار">Testing Tools</h3>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Selenium</span>
+                        <span class="skill-percentage">88%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="88"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>JUnit</span>
+                        <span class="skill-percentage">82%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="82"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Postman</span>
+                        <span class="skill-percentage">78%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="78"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>JMeter</span>
+                        <span class="skill-percentage">75%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="75"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category animate-on-scroll">
+                <h3 class="category-title" data-en="Bug Tracking" data-ar="تتبع الأخطاء">Bug Tracking</h3>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>JIRA</span>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="85"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span data-en="Test Case Design" data-ar="تصميم حالات الاختبار">Test Case Design</span>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="90"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span data-en="Bug Reporting" data-ar="تقرير الأخطاء">Bug Reporting</span>
+                        <span class="skill-percentage">88%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="88"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category animate-on-scroll">
+                <h3 class="category-title" data-en="Other Skills" data-ar="مهارات أخرى">Other Skills</h3>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Java</span>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="80"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>SQL</span>
+                        <span class="skill-percentage">75%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="75"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span data-en="Problem Solving" data-ar="حل المشكلات">Problem Solving</span>
+                        <span class="skill-percentage">95%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="95"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <article id="projects" class="projects">
+        <h2 class="mb-5" data-en="Latest Projects" data-ar="أحدث المشاريع">Latest <span>Projects</span></h2>
+        <div class="cards-container">
+
+            <!-- Project Card 1 -->
+            <div class="project-card" data-project="project1">
+                <img src="https://thf.bing.com/th/id/OIP.w-uYN0EzgGTjrR2oD6DSPAHaE8?w=226&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.5&pid=1.7&rm=3"
+                    alt="E-Commerce Testing" class="card-image">
+
+                <div class="card-overlay">
+                    <h3 class="project-title" data-en="E-Commerce Testing" data-ar="اختبار موقع تجارة إلكترونية">E-Commerce Testing</h3>
+                    <a href="project1.html" class="visit-button" data-en="View Details" data-ar="عرض التفاصيل">View Details</a>
+                </div>
+
+                <div class="card-info">
+                    <div class="project-name" data-en="E-Commerce Test Suite" data-ar="مجموعة اختبارات موقع تجارة إلكترونية">E-Commerce Test Suite</div>
+                    <div class="project-description" data-en="Comprehensive testing of an e-commerce platform including functionality, usability, and performance testing." data-ar="اختبار شامل لمنصة تجارة إلكترونية يشمل اختبار الوظائف وسهولة الاستخدام واختبار الأداء.">
+                        Comprehensive testing of an e-commerce platform including functionality, usability, and performance testing.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Card 2 -->
+            <div class="project-card" data-project="project2">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80"
+                    alt="Mobile App Testing" class="card-image">
+
+                <div class="card-overlay">
+                    <h3 class="project-title" data-en="Mobile App Testing" data-ar="اختبار تطبيقات الجوال">Mobile App Testing</h3>
+                    <a href="project2.html" class="visit-button" data-en="View Details" data-ar="عرض التفاصيل">View Details</a>
+                </div>
+
+                <div class="card-info">
+                    <div class="project-name" data-en="Mobile Application QA" data-ar="ضمان جودة تطبيقات الجوال">Mobile Application QA</div>
+                    <div class="project-description" data-en="End-to-end testing of mobile applications on both iOS and Android platforms." data-ar="اختبار شامل لتطبيقات الجوال على منصتي iOS و Android.">
+                        End-to-end testing of mobile applications on both iOS and Android platforms.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Card 3 -->
+            <div class="project-card" data-project="project3">
+                <img src="https://images.unsplash.com/photo-1550439062-609e1531270e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80"
+                    alt="API Testing" class="card-image">
+
+                <div class="card-overlay">
+                    <h3 class="project-title" data-en="API Testing" data-ar="اختبار واجهات البرمجة">API Testing</h3>
+                    <a href="project3.html" class="visit-button" data-en="View Details" data-ar="عرض التفاصيل">View Details</a>
+                </div>
+
+                <div class="card-info">
+                    <div class="project-name" data-en="REST API Test Automation" data-ar="أتمتة اختبار واجهات REST">REST API Test Automation</div>
+                    <div class="project-description" data-en="Automated testing of RESTful APIs using Postman and custom scripts to ensure reliability and performance." data-ar="اختبار آلي لواجهات برمجة تطبيقات REST باستخدام Postman ونصوص مخصصة لضمان الموثوقية والأداء.">
+                        Automated testing of RESTful APIs using Postman and custom scripts to ensure reliability and performance.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <article id="contact" class="contact">
+        <div class="container">
+            <form class="contact-form" id="contactForm" action="https://formspree.io/f/xyzdbbgd" method="POST">
+                <div id="successMsg" class="success">
+                    Message sent successfully!
+                </div>
+
+                <h2 data-en="Contact Me" data-ar="اتصل بي">Contact Me</h2>
+
+                <div class="form-group">
+                    <label for="name" data-en="Name" data-ar="الاسم">Name</label>
+                    <input type="text" id="name" name="name" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="email" data-en="Email" data-ar="البريد الإلكتروني">Email</label>
+                    <input type="email" id="email" name="email" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="message" data-en="Message" data-ar="الرسالة">Message</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+
+                <button type="submit" data-en="Send Message" data-ar="إرسال الرسالة">Send Message</button>
+            </form>
+        </div>
+    </article>
+
+    <article id="contains" class="contains">
+        <h2 class="section-title animate-on-scroll" data-en="Contact Me" data-ar="اتصل بي">Contact Me</h2>
+        <div class="container">
+            <div class="mylinker mt-3">
+                <a style="color:rgb(255,157,0)" href="https://www.facebook.com/share/19tQbokwFr/"><i class="fab fa-facebook-f"></i></a>
+                <a style="color:rgb(255,157,0)" href="mailto:moaraby1110@gmail.com"><i class="fas fa-envelope"></i></a>
+                <a style="color:rgb(255,157,0)" href="https://github.com/Mohamedgog" target="_blank"> <i class="fab fa-github"></i> </a>
+                <a style="color:rgb(255,157,0)" href="https://www.linkedin.com/in/mohamed-araby-doma?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"
+                    rel="noopener noreferrer">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+        </div>           
+    </article>
+
+   
+    
+     <script src="js/main.js"></script>
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+   
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+      <script>
+        // Initialize everything when DOM is fully loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check if Typed.js is loaded, if not load it
+            if (typeof Typed === 'undefined') {
+                loadTypedJS();
+            } else {
+                initializeAllFeatures();
+            }
+        });
+
+        function loadTypedJS() {
+            const script = document.createElement('script');
+            script.src = 'https://cdn.jsdelivr.net/npm/typed.js@2.0.12';
+            script.onload = function() {
+                initializeAllFeatures();
+            };
+            script.onerror = function() {
+                console.warn('Failed to load Typed.js, using fallback');
+                initializeFallbackTyping();
+                initializeAllFeatures();
+            };
+            document.head.appendChild(script);
+        }
+
+        function initializeAllFeatures() {
+            initializeTypedJS();
+            initializeScrollProgress();
+            initializeBackToTop();
+            initializeImageLazyLoading();
+            initializeCVDownload();
+        }
+
+        function initializeTypedJS() {
+            const typedElement = document.getElementById('typed-text');
+            if (!typedElement) return;
+
+            if (typeof Typed !== 'undefined') {
+                // Destroy existing instance if any
+                if (window.typedInstance) {
+                    window.typedInstance.destroy();
+                }
+
+                window.typedInstance = new Typed("#typed-text", {
+                    strings: [
+                        "QA Engineer", 
+                        "QC Tester", 
+                        "Manual Tester", 
+                        "Automation Tester", 
+                        "Mobile Tester",
+                        "Performance Tester",
+                        "Security Tester"
+                    ],
+                    typeSpeed: 80,
+                    backSpeed: 50,
+                    backDelay: 2000,
+                    startDelay: 500,
+                    loop: true,
+                    showCursor: true,
+                    cursorChar: '|',
+                    autoInsertCss: true,
+                    smartBackspace: true
+                });
+            }
+        }
+
+        function initializeFallbackTyping() {
+            const typedElement = document.getElementById('typed-text');
+            if (!typedElement) return;
+
+            const texts = [
+                "QA Engineer", 
+                "QC Tester", 
+                "Manual Tester", 
+                "Automation Tester", 
+                "Mobile Tester"
+            ];
+            
+            let textIndex = 0;
+            let charIndex = 0;
+            let isDeleting = false;
+
+            function typeText() {
+                const currentText = texts[textIndex];
+                
+                if (isDeleting) {
+                    typedElement.textContent = currentText.substring(0, charIndex - 1);
+                    charIndex--;
+                } else {
+                    typedElement.textContent = currentText.substring(0, charIndex + 1);
+                    charIndex++;
+                }
+
+                let typeSpeed = isDeleting ? 50 : 100;
+
+                if (!isDeleting && charIndex === currentText.length) {
+                    typeSpeed = 2000;
+                    isDeleting = true;
+                } else if (isDeleting && charIndex === 0) {
+                    isDeleting = false;
+                    textIndex = (textIndex + 1) % texts.length;
+                    typeSpeed = 500;
+                }
+
+                setTimeout(typeText, typeSpeed);
+            }
+
+            typeText();
+        }
+
+        function initializeScrollProgress() {
+            // Create scroll progress indicator
+            const scrollIndicator = document.createElement('div');
+            scrollIndicator.className = 'scroll-indicator';
+            scrollIndicator.innerHTML = '<div class="scroll-progress"></div>';
+            document.body.appendChild(scrollIndicator);
+
+            const scrollProgress = scrollIndicator.querySelector('.scroll-progress');
+
+            window.addEventListener('scroll', function() {
+                const scrollTop = window.pageYOffset;
+                const docHeight = document.body.scrollHeight - window.innerHeight;
+                const scrollPercent = (scrollTop / docHeight) * 100;
+                scrollProgress.style.width = scrollPercent + '%';
+            });
+        }
+
+        function initializeBackToTop() {
+            // Create back to top button
+            const backToTop = document.createElement('div');
+            backToTop.className = 'back-to-top';
+            backToTop.innerHTML = '<i class="fas fa-arrow-up"></i>';
+            backToTop.style.cssText = `
+                position: fixed;
+                bottom: 30px;
+                right: 30px;
+                width: 50px;
+                height: 50px;
+                background: var(--hover-color);
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: white;
+                cursor: pointer;
+                transition: all 0.3s ease;
+                opacity: 0;
+                transform: translateY(100px);
+                z-index: 1000;
+                box-shadow: 0 4px 15px rgba(214, 137, 16, 0.3);
+            `;
+            document.body.appendChild(backToTop);
+
+            // Show/hide back to top button
+            window.addEventListener('scroll', function() {
+                if (window.pageYOffset > 300) {
+                    backToTop.style.opacity = '1';
+                    backToTop.style.transform = 'translateY(0)';
+                } else {
+                    backToTop.style.opacity = '0';
+                    backToTop.style.transform = 'translateY(100px)';
+                }
+            });
+
+            // Back to top functionality
+            backToTop.addEventListener('click', function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+
+            // Hover effects
+            backToTop.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px) scale(1.1)';
+                this.style.boxShadow = '0 8px 25px rgba(214, 137, 16, 0.5)';
+            });
+
+            backToTop.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+                this.style.boxShadow = '0 4px 15px rgba(214, 137, 16, 0.3)';
+            });
+        }
+
+        function initializeImageLazyLoading() {
+            // Lazy loading for images
+            const images = document.querySelectorAll('img[data-src]');
+            
+            if ('IntersectionObserver' in window) {
+                const imageObserver = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const img = entry.target;
+                            img.src = img.dataset.src;
+                            img.classList.remove('lazy');
+                            imageObserver.unobserve(img);
+                        }
+                    });
+                });
+
+                images.forEach(img => imageObserver.observe(img));
+            } else {
+                // Fallback for older browsers
+                images.forEach(img => {
+                    img.src = img.dataset.src;
+                    img.classList.remove('lazy');
+                });
+            }
+        }
+
+        function initializeCVDownload() {
+            const cvButton = document.querySelector('a[href*="cv"]');
+            if (cvButton) {
+                cvButton.addEventListener('click', function(e) {
+                    // Add download tracking
+                    gtag && gtag('event', 'download', {
+                        'event_category': 'CV',
+                        'event_label': 'Mohamed Araby CV'
+                    });
+                    
+                    // Show download feedback
+                    const originalText = this.textContent;
+                    this.textContent = 'Downloading...';
+                    this.style.pointerEvents = 'none';
+                    
+                    setTimeout(() => {
+                        this.textContent = originalText;
+                        this.style.pointerEvents = 'auto';
+                    }, 2000);
+                });
+            }
+        }
+
+        // Language switching with Typed.js update
+        function updateTypedForLanguage(lang) {
+            if (window.typedInstance && typeof Typed !== 'undefined') {
+                window.typedInstance.destroy();
+                
+                const strings = lang === 'ar' ? 
+                    ["مهندس ضمان الجودة", "مختبر ضمان الجودة", "مختبر يدوي", "مختبر آلي", "مختبر تطبيقات جوال"] :
+                    ["QA Engineer", "QC Tester", "Manual Tester", "Automation Tester", "Mobile Tester"];
+                
+                setTimeout(() => {
+                    window.typedInstance = new Typed("#typed-text", {
+                        strings: strings,
+                        typeSpeed: 80,
+                        backSpeed: 50,
+                        backDelay: 2000,
+                        startDelay: 500,
+                        loop: true,
+                        showCursor: true,
+                        cursorChar: '|',
+                        autoInsertCss: true,
+                        smartBackspace: true
+                    });
+                }, 100);
+            }
+        }
+
+        // Enhanced contact form with validation
+        function enhanceContactForm() {
+            const form = document.getElementById('contactForm');
+            if (!form) return;
+
+            // Add real-time validation
+            const inputs = form.querySelectorAll('input, textarea');
+            inputs.forEach(input => {
+                input.addEventListener('blur', validateInput);
+                input.addEventListener('input', clearError);
+            });
+
+            function validateInput(e) {
+                const input = e.target;
+                const value = input.value.trim();
+                let isValid = true;
+                let message = '';
+
+                // Remove existing error
+                clearError.call(input);
+
+                switch(input.type) {
+                    case 'text':
+                        if (value.length < 2) {
+                            isValid = false;
+                            message = 'Name must be at least 2 characters long';
+                        }
+                        break;
+                    case 'email':
+                        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                        if (!emailRegex.test(value)) {
+                            isValid = false;
+                            message = 'Please enter a valid email address';
+                        }
+                        break;
+                    default:
+                        if (input.tagName === 'TEXTAREA' && value.length < 10) {
+                            isValid = false;
+                            message = 'Message must be at least 10 characters long';
+                        }
+                }
+
+                if (!isValid) {
+                    showInputError(input, message);
+                }
+            }
+
+            function clearError() {
+                this.classList.remove('error');
+                const errorMsg = this.parentNode.querySelector('.error-message');
+                if (errorMsg) {
+                    errorMsg.remove();
+                }
+            }
+
+            function showInputError(input, message) {
+                input.classList.add('error');
+                const errorDiv = document.createElement('div');
+                errorDiv.className = 'error-message';
+                errorDiv.style.cssText = 'color: #e74c3c; font-size: 0.875rem; margin-top: 0.25rem;';
+                errorDiv.textContent = message;
+                input.parentNode.appendChild(errorDiv);
+            }
+        }
+
+        // Initialize enhanced features
+        document.addEventListener('DOMContentLoaded', function() {
+            enhanceContactForm();
+        });
+
+        // Performance monitoring
+        window.addEventListener('load', function() {
+            setTimeout(() => {
+                if (window.performance && window.performance.timing) {
+                    const loadTime = window.performance.timing.loadEventEnd - window.performance.timing.navigationStart;
+                    console.log('Page load time:', loadTime + 'ms');
+                }
+            }, 0);
+        });
+
+        // Error boundary for JavaScript errors
+        window.addEventListener('error', function(e) {
+            console.warn('JavaScript error caught:', e.message);
+            
+            // Try to maintain core functionality
+            if (e.message.includes('Typed')) {
+                initializeFallbackTyping();
+            }
+        });
+
+        // Service worker registration for PWA capabilities (optional)
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function() {
+                // Register service worker if available
+                // navigator.serviceWorker.register('/sw.js');
+            });
+        }
+    </script>
+
+    <!-- Additional CSS for new features -->
+    <style>
+        .lazy {
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .lazy.loaded {
+            opacity: 1;
+        }
+
+        .error {
+            border-color: #e74c3c !important;
+            box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.1) !important;
+        }
+
+        .error-message {
+            animation: shake 0.5s ease-in-out;
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-5px); }
+            75% { transform: translateX(5px); }
+        }
+
+        /* Back to top button animation */
+        .back-to-top:hover {
+            transform: translateY(-5px) scale(1.1);
+        }
+
+        /* Loading state for buttons */
+        .btn.loading {
+            pointer-events: none;
+            opacity: 0.7;
+        }
+
+        .btn.loading::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 16px;
+            height: 16px;
+            margin: -8px 0 0 -8px;
+            border: 2px solid currentColor;
+            border-top-color: transparent;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+    </style>
+</body>
+
+</html>

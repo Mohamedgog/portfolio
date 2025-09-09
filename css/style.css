@@ -1,0 +1,283 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-color: #1f242d;
+    --f-color: #ffffff;
+    --hover-color: #d68910;
+    --color-button: #00e5e0;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: white;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Custom Navbar */
+.custom-navbar {
+    background: rgba(247, 183, 6, 0.308) !important;
+    backdrop-filter: blur(5px);
+    border-radius: 15px;
+    border: 1px solid rgba(214, 137, 16, 0.3);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    padding: 6px 20px;
+    transition: all 0.3s ease;
+    z-index: 1000;
+    margin: 10px auto;
+    max-width: 95%;
+    height: 60px;
+}
+
+.custom-navbar .navbar-brand {
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.custom-navbar .navbar-brand span {
+    color: var(--hover-color);
+}
+
+.custom-navbar .nav-link {
+    color: #fff !important;
+    margin: 0 10px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.custom-navbar .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--hover-color);
+    transition: width 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover::after {
+    width: 100%;
+}
+
+.custom-navbar .nav-link:hover {
+    color: var(--hover-color) !important;
+}
+
+.language-switcher .btn {
+    border-color: #151514;
+    color: #060606;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+.language-switcher .btn:hover {
+    background-color: var(--hover-color);
+    color: #fff;
+}
+
+.git-hubb a {
+    color: #fff;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+}
+
+.git-hubb a:hover {
+    color: var(--hover-color);
+}
+
+/* Header Section */
+header {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 80px;
+}
+
+header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+header .text {
+    max-width: 600px;
+}
+
+header .text h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+header .text h1 {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+}
+
+header .text h1 span {
+    color: var(--hover-color);
+}
+
+header .text h3 {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+}
+
+header .text h3 span {
+    color: var(--hover-color);
+}
+
+header .mylink {
+    margin-bottom: 25px;
+}
+
+header .mylink a {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: 2px solid var(--hover-color);
+    border-radius: 50%;
+    color: var(--hover-color);
+    text-decoration: none;
+    margin-right: 10px;
+    transition: all 0.3s ease;
+    text-align: center;
+    line-height: 36px;
+}
+
+header .mylink a:hover {
+    background: var(--hover-color);
+    color: #fff;
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px var(--hover-color);
+}
+
+header .btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background: var(--hover-color);
+    border-radius: 40px;
+    box-shadow: 0 0 10px var(--hover-color);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+header .btn:hover {
+    box-shadow: 0 0 20px var(--hover-color);
+    transform: scale(1.05);
+}
+
+header .img img {
+    max-width: 400px;
+    border-radius: 50%;
+    border: 5px solid var(--hover-color);
+    box-shadow: 0 0 30px var(--hover-color);
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* Button hover effect for all buttons */
+.btn:hover, .visit-button:hover, .mylink a:hover, .mylinker a:hover {
+    background: #000 !important;
+    color: #fff !important;
+    border-color: #000 !important;
+}
+
+/* Image border animation */
+.img img, .image-about img, .project-card img, .skill-category {
+    position: relative;
+    overflow: hidden;
+}
+
+.img img::before, .image-about img::before, .project-card img::before, .skill-category::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: 2px solid transparent;
+    border-radius: inherit;
+    animation: borderPulse 2s infinite;
+    pointer-events: none;
+}
+
+@keyframes borderPulse {
+    0% {
+        border-color: transparent;
+    }
+    50% {
+        border-color: var(--hover-color);
+    }
+    100% {
+        border-color: transparent;
+    }
+}
+
+.img img:hover::before, .image-about img:hover::before, .project-card:hover img::before, .skill-category:hover::before {
+    animation: borderPulse 1s infinite;
+}
+
+/* Responsive Design */
+@media (max-width: 991px) {
+    header .main {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    header .text {
+        max-width: 100%;
+    }
+    
+    header .img {
+        margin-top: 40px;
+    }
+    
+    header .img img {
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    header .text h1 {
+        font-size: 2.5rem;
+    }
+    
+    header .text h2,
+    header .text h3 {
+        font-size: 1.5rem;
+    }
+    
+    .custom-navbar {
+        padding: 0px 23px;
+    }
+    
+    .custom-navbar .navbar-nav {
+        text-align: center;
+    }
+}
